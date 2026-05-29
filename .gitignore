@@ -1,0 +1,10 @@
+node_modules/
+dist/
+figma-extract/
+.DS_Store
+.env.local
+*.log
+*.err
+verification-*.png
+
+.vercel
